@@ -1,0 +1,37 @@
+======================================================================
+RESOURCE MONITORING SUMMARY
+======================================================================
+Samples: 4
+Interval: 1.0s
+Duration: 33.4s
+======================================================================
+
+--- HOST CPU ---
+  Min:  0.80%
+  Max:  23.60%
+  Mean: 6.70%
+  P95:  23.60%
+
+--- HOST MEMORY ---
+  Min:  20.10%
+  Max:  20.30%
+  Mean: 20.15%
+
+--- BALANA ENGINE ---
+  CPU - Mean: 0.02%
+  CPU - Max:  0.03%
+  Mem - Mean: 2.68%
+  Mem - Max:  2.69%
+
+--- AUTHZFORCE ENGINE ---
+  CPU - Mean: 0.02%
+  CPU - Max:  0.02%
+  Mem - Mean: 3.14%
+  Mem - Max:  3.14%
+
+--- OPA ENGINE ---
+  CPU - Mean: 0.01%
+  CPU - Max:  0.04%
+  Mem - Mean: 0.41%
+  Mem - Max:  0.41%
+

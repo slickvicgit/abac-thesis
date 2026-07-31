@@ -1,0 +1,10 @@
+server:
+  port: 8080
+
+authzforce:
+  pdp:
+    root-policy: |
+      <?xml version="1.0" encoding="UTF-8"?>
+      <PolicySet xmlns="urn:oasis:names:tc:xacml:3.0:core:schema:wd-17"
+                 PolicyCombiningAlgId="urn:oasis:names:tc:xacml:3.0:policy-combining-algorithm:deny-overrides">
+      </PolicySet>

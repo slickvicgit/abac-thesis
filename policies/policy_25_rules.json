@@ -1,0 +1,445 @@
+{
+  "name": "PolicySet_25_rules",
+  "rules": [
+    {
+      "id": "rule_0",
+      "effect": "Deny",
+      "conditions": [
+        {
+          "attribute": "role",
+          "operator": "starts-with",
+          "value": "value_6"
+        },
+        {
+          "attribute": "classification",
+          "operator": "starts-with",
+          "value": "value_1"
+        },
+        {
+          "attribute": "department",
+          "operator": "==",
+          "value": "value_10"
+        }
+      ]
+    },
+    {
+      "id": "rule_1",
+      "effect": "Deny",
+      "conditions": [
+        {
+          "attribute": "clearance",
+          "operator": "!=",
+          "value": "value_5"
+        },
+        {
+          "attribute": "employee_type",
+          "operator": "starts-with",
+          "value": "value_4"
+        }
+      ]
+    },
+    {
+      "id": "rule_2",
+      "effect": "Permit",
+      "conditions": [
+        {
+          "attribute": "employee_type",
+          "operator": "==",
+          "value": "value_9"
+        },
+        {
+          "attribute": "role",
+          "operator": "==",
+          "value": "value_9"
+        }
+      ]
+    },
+    {
+      "id": "rule_3",
+      "effect": "Permit",
+      "conditions": [
+        {
+          "attribute": "sensitivity",
+          "operator": "==",
+          "value": "value_3"
+        },
+        {
+          "attribute": "sensitivity",
+          "operator": "!=",
+          "value": "value_1"
+        },
+        {
+          "attribute": "classification",
+          "operator": "==",
+          "value": "value_8"
+        }
+      ]
+    },
+    {
+      "id": "rule_4",
+      "effect": "Permit",
+      "conditions": [
+        {
+          "attribute": "clearance",
+          "operator": "!=",
+          "value": "value_1"
+        },
+        {
+          "attribute": "network_zone",
+          "operator": "starts-with",
+          "value": "value_8"
+        }
+      ]
+    },
+    {
+      "id": "rule_5",
+      "effect": "Deny",
+      "conditions": [
+        {
+          "attribute": "sensitivity",
+          "operator": "!=",
+          "value": "value_2"
+        },
+        {
+          "attribute": "time",
+          "operator": "starts-with",
+          "value": "value_7"
+        }
+      ]
+    },
+    {
+      "id": "rule_6",
+      "effect": "Deny",
+      "conditions": [
+        {
+          "attribute": "classification",
+          "operator": "starts-with",
+          "value": "value_5"
+        },
+        {
+          "attribute": "owner",
+          "operator": "!=",
+          "value": "value_10"
+        }
+      ]
+    },
+    {
+      "id": "rule_7",
+      "effect": "Deny",
+      "conditions": [
+        {
+          "attribute": "owner",
+          "operator": "==",
+          "value": "value_7"
+        },
+        {
+          "attribute": "employee_type",
+          "operator": "starts-with",
+          "value": "value_3"
+        },
+        {
+          "attribute": "device_trust",
+          "operator": "!=",
+          "value": "value_7"
+        }
+      ]
+    },
+    {
+      "id": "rule_8",
+      "effect": "Permit",
+      "conditions": [
+        {
+          "attribute": "employee_type",
+          "operator": "starts-with",
+          "value": "value_8"
+        },
+        {
+          "attribute": "sensitivity",
+          "operator": "!=",
+          "value": "value_8"
+        }
+      ]
+    },
+    {
+      "id": "rule_9",
+      "effect": "Deny",
+      "conditions": [
+        {
+          "attribute": "network_zone",
+          "operator": "!=",
+          "value": "value_5"
+        },
+        {
+          "attribute": "sensitivity",
+          "operator": "!=",
+          "value": "value_7"
+        }
+      ]
+    },
+    {
+      "id": "rule_10",
+      "effect": "Permit",
+      "conditions": [
+        {
+          "attribute": "device_trust",
+          "operator": "starts-with",
+          "value": "value_1"
+        },
+        {
+          "attribute": "network_zone",
+          "operator": "==",
+          "value": "value_10"
+        }
+      ]
+    },
+    {
+      "id": "rule_11",
+      "effect": "Permit",
+      "conditions": [
+        {
+          "attribute": "network_zone",
+          "operator": "!=",
+          "value": "value_3"
+        },
+        {
+          "attribute": "location",
+          "operator": "==",
+          "value": "value_4"
+        },
+        {
+          "attribute": "classification",
+          "operator": "!=",
+          "value": "value_7"
+        }
+      ]
+    },
+    {
+      "id": "rule_12",
+      "effect": "Permit",
+      "conditions": [
+        {
+          "attribute": "time",
+          "operator": "==",
+          "value": "value_8"
+        },
+        {
+          "attribute": "sensitivity",
+          "operator": "!=",
+          "value": "value_2"
+        }
+      ]
+    },
+    {
+      "id": "rule_13",
+      "effect": "Permit",
+      "conditions": [
+        {
+          "attribute": "clearance",
+          "operator": "starts-with",
+          "value": "value_2"
+        },
+        {
+          "attribute": "owner",
+          "operator": "!=",
+          "value": "value_5"
+        }
+      ]
+    },
+    {
+      "id": "rule_14",
+      "effect": "Permit",
+      "conditions": [
+        {
+          "attribute": "department",
+          "operator": "!=",
+          "value": "value_10"
+        },
+        {
+          "attribute": "time",
+          "operator": "!=",
+          "value": "value_6"
+        }
+      ]
+    },
+    {
+      "id": "rule_15",
+      "effect": "Permit",
+      "conditions": [
+        {
+          "attribute": "employee_type",
+          "operator": "!=",
+          "value": "value_8"
+        },
+        {
+          "attribute": "owner",
+          "operator": "==",
+          "value": "value_3"
+        }
+      ]
+    },
+    {
+      "id": "rule_16",
+      "effect": "Permit",
+      "conditions": [
+        {
+          "attribute": "network_zone",
+          "operator": "starts-with",
+          "value": "value_1"
+        },
+        {
+          "attribute": "clearance",
+          "operator": "starts-with",
+          "value": "value_1"
+        },
+        {
+          "attribute": "role",
+          "operator": "!=",
+          "value": "value_5"
+        }
+      ]
+    },
+    {
+      "id": "rule_17",
+      "effect": "Permit",
+      "conditions": [
+        {
+          "attribute": "time",
+          "operator": "starts-with",
+          "value": "value_4"
+        },
+        {
+          "attribute": "time",
+          "operator": "starts-with",
+          "value": "value_4"
+        }
+      ]
+    },
+    {
+      "id": "rule_18",
+      "effect": "Permit",
+      "conditions": [
+        {
+          "attribute": "network_zone",
+          "operator": "==",
+          "value": "value_3"
+        },
+        {
+          "attribute": "role",
+          "operator": "==",
+          "value": "value_4"
+        }
+      ]
+    },
+    {
+      "id": "rule_19",
+      "effect": "Permit",
+      "conditions": [
+        {
+          "attribute": "role",
+          "operator": "starts-with",
+          "value": "value_10"
+        },
+        {
+          "attribute": "clearance",
+          "operator": "starts-with",
+          "value": "value_9"
+        }
+      ]
+    },
+    {
+      "id": "rule_20",
+      "effect": "Permit",
+      "conditions": [
+        {
+          "attribute": "role",
+          "operator": "starts-with",
+          "value": "value_2"
+        },
+        {
+          "attribute": "device_trust",
+          "operator": "starts-with",
+          "value": "value_1"
+        },
+        {
+          "attribute": "clearance",
+          "operator": "!=",
+          "value": "value_5"
+        }
+      ]
+    },
+    {
+      "id": "rule_21",
+      "effect": "Deny",
+      "conditions": [
+        {
+          "attribute": "time",
+          "operator": "!=",
+          "value": "value_7"
+        },
+        {
+          "attribute": "department",
+          "operator": "!=",
+          "value": "value_9"
+        },
+        {
+          "attribute": "time",
+          "operator": "==",
+          "value": "value_3"
+        }
+      ]
+    },
+    {
+      "id": "rule_22",
+      "effect": "Permit",
+      "conditions": [
+        {
+          "attribute": "location",
+          "operator": "==",
+          "value": "value_5"
+        },
+        {
+          "attribute": "department",
+          "operator": "==",
+          "value": "value_10"
+        },
+        {
+          "attribute": "device_trust",
+          "operator": "==",
+          "value": "value_7"
+        }
+      ]
+    },
+    {
+      "id": "rule_23",
+      "effect": "Deny",
+      "conditions": [
+        {
+          "attribute": "sensitivity",
+          "operator": "!=",
+          "value": "value_8"
+        },
+        {
+          "attribute": "location",
+          "operator": "!=",
+          "value": "value_9"
+        }
+      ]
+    },
+    {
+      "id": "rule_24",
+      "effect": "Permit",
+      "conditions": [
+        {
+          "attribute": "employee_type",
+          "operator": "starts-with",
+          "value": "value_1"
+        },
+        {
+          "attribute": "owner",
+          "operator": "starts-with",
+          "value": "value_9"
+        }
+      ]
+    }
+  ]
+}
